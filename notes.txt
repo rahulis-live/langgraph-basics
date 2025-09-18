@@ -1,0 +1,6 @@
+1. Instead of using conda or python virtual environment ,
+    i am using uv manager, which is very fast comapred to other environments.
+    it's 10 to 100 times fatser than pip.
+
+    
+
